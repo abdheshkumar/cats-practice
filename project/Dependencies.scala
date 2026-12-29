@@ -17,7 +17,7 @@ object Dependencies {
 
 
   lazy val scalaTest = Seq(
-    "org.scalatest"     %% "scalatest"       % "3.2.19"   % Test,
+    "org.scalatest"     %% "scalatest"       % "3.2.20"   % Test,
     "org.scalacheck"    %% "scalacheck"      % "1.18.1"  % Test,
     "org.scalatestplus" %% "scalacheck-1-14" % "3.2.2.0" % Test
   )
